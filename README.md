@@ -16,8 +16,8 @@ siddiq@github:~$ whoami
 
 I'm **Siddiq**, a founder and full-stack developer passionate about building technology-driven products, intelligent applications, and solving real-world problems.
 
-- 🎓 Computer Science student at **S-VYASA Deemed to be University**
-- 🚀 Co-founder & CMO at **Truqorun**
+- <a href="https://www.svyasa.edu.in/"><img src="https://www.svyasa.edu.in/img/svyasa-logo-1-01.svg" height="20" align="absmiddle" alt="S-VYASA Logo" /></a> Computer Science student at [**S-VYASA Deemed to be University**](https://www.svyasa.edu.in/)
+- <a href="https://truqorun.com/"><img src="https://truqorun.com/brand/mark-hub-on-dark.svg" height="20" align="absmiddle" alt="Truqorun Logo" /></a> Co-founder & CMO at [**Truqorun**](https://truqorun.com/)
 - 💻 Building modern full-stack web applications
 - 🧠 Interested in **Artificial Intelligence**, **Machine Learning**, and **Data Science**
 - 🔬 Exploring intelligent agents, NLP, and scalable software systems
