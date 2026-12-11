@@ -89,10 +89,6 @@ I'm **Siddiq**, a founder and full-stack developer passionate about building tec
   <img src="https://streak-stats.demolab.com/?user=siddiq-1000&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
-<p align="center">
-  <img width="100%" src="https://ghchart.rshah.org/2563EB/siddiq-1000" alt="Siddiq's Contribution Graph" />
-</p>
-
 ---
 
 ## ✨ My Philosophy
